@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        header {
+            background-color: cornflowerblue;
+            display: flex;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .first {
+            background-color: coral;
+            display: flex;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .second {
+            background-color: crimson;
+            display: flex;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .third {
+            background-color: darkcyan;
+            display: flex;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+
+        .featured {
+            grid-column: span 2;
+        }
+
+
+        .card {
+            background: #cce6ff;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        footer {
+            background-color: darkolivegreen;
+            display: flex;
+            justify-content: center;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h2>Header</h2>
+    </header>
+    <main>
+        <div class="first">
+            <h2 class="title">About</h2>
+        </div>
+        <div class="second">
+            <h2 class="title">Something</h2>
+        </div>
+        <div class="third">
+            <h2 class="title">Gallery</h2>
+        </div>
+        <div class="grid">
+            <div class="card featured">featured</div>
+            <div class="card">project</div>
+            <div class="card">project</div>
+            <div class="card">project</div>
+            <div class="card">project</div>
+        </div>
+    </main>
+    <footer>Footer</footer>
+</body>
+
+</html>
